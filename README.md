@@ -71,3 +71,4 @@ This repository is set up to avoid publishing machine-local artifacts:
 - Benchmark fixture content is deterministic by design.
 - Do not push from benchmark runs inside fixture repositories.
 - Commit message format follows `AGENTS.md` for consistency.
+- Repository default branch is `main`.

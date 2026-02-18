@@ -1,0 +1,7 @@
+work/
+tmp/
+*.log
+.darkfactory/
+.opencode/node_modules/
+reports/*.md
+!reports/.gitkeep

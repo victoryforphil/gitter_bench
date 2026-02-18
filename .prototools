@@ -1,0 +1,2 @@
+[plugins.tools]
+hyperfine = "https://raw.githubusercontent.com/Phault/proto-toml-plugins/main/hyperfine/plugin.toml"
